@@ -43,7 +43,7 @@ AI-Image-Generator/
 
 ### Clone Repository
 
-git clone https://github.com/yourusername/AI-Image-Generator.git
+git clone https://github.com/rajputans/AI_Image_Generator_App
 cd AI-Image-Generator
 
 
